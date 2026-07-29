@@ -124,11 +124,11 @@ Business commerce application supporting:
 
 ## 📫 Contact
 
-LinkedIn
+LinkedIn: https://www.linkedin.com/in/abdalrahim-hassan/
 
-Email
+Email: abdurrahim.kururu@gmail.com
 
-Portfolio
+Portfolio: https://kururu-abdo.github.io/my_portfolio/
 
 ---
 
