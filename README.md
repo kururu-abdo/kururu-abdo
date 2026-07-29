@@ -1,31 +1,121 @@
-### Hi there 👋
+# Hi, I'm Abdurrahim Hassan 👋
 
-[![Kururu's github stats](https://github-readme-stats.vercel.app/api?username=kururu-abdo&show_icons=true)](https://github.com/anuraghazra/github-readme-stats)
+Senior Mobile Software Engineer with 6+ years of experience building enterprise mobile applications using Flutter, Android, and iOS.
 
-  <code><img width="15%" src="https://www.vectorlogo.zone/logos/android/android-ar21.svg"></code>
-  <code><img width="15%" src="https://www.vectorlogo.zone/logos/java/java-horizontal.svg"></code>
-  <code><img width="15%" src="https://www.vectorlogo.zone/logos/kotlinlang/kotlinlang-ar21.svg"></code>
-  <code><img width="15%" src="https://www.vectorlogo.zone/logos/flutterio/flutterio-ar21.svg"></code>
-  <code><img width="15%" src="https://www.vectorlogo.zone/logos/dartlang/dartlang-ar21.svg"></code>
-  <code><img width="15%" src="https://www.vectorlogo.zone/logos/swift/swift-ar21.svg"></code>
+I specialize in scalable mobile architecture, ERP integration, offline-first systems, and CI/CD automation.
 
- 
-</p>
+---
 
+## 🚀 About Me
 
+- 📱 Senior Flutter Engineer
+- 🤖 Android & iOS Developer
+- 🏢 Enterprise Mobile Applications
+- 🔄 CI/CD Automation
+- 🏗 Clean Architecture
+- 📦 Odoo ERP Integration
+- 🌍 Based in Saudi Arabia
+- 💼 Open to Senior Mobile opportunities
 
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=kururu-abdo&layout=compact)](https://github.com/anuraghazra/github-readme-stats)
-<p>  
+---
 
+## 💼 Core Expertise
 
+- Flutter
+- Dart
+- Android
+- Kotlin
+- Java
+- iOS
+- Swift
+- Clean Architecture
+- MVVM
+- REST APIs
+- Firebase
+- Supabase
+- Odoo ERP
+- SQLite
+- GitHub Actions
+- Fastlane
 
+---
 
+## 🏗 Featured Projects
 
+### Enterprise ERP Mobile
 
+Enterprise ERP application supporting:
 
+- Sales
+- Warehouse
+- Inventory
+- HR
+- Accounting
 
+Tech Stack
 
+Flutter
 
-[![Readme Card](https://github-readme-stats.vercel.app/api/pin/?username=kururu-abdo&repo=Scan2Pdf)](https://github.com/anuraghazra/github-readme-stats)
-[![Readme Card](https://github-readme-stats.vercel.app/api/pin/?username=kururu-abdo&repo=youtube_clone)](https://github.com/anuraghazra/github-readme-stats)
-[![Readme Card](https://github-readme-stats.vercel.app/api/pin/?username=kururu-abdo&repo=PasswordManager)](https://github.com/anuraghazra/github-readme-stats)
+Provider
+
+Odoo
+
+SQLite
+
+REST API
+
+---
+
+### Warehouse Management System
+
+Offline-first warehouse application supporting:
+
+- Barcode Scanner
+
+- Picking
+
+- Inventory
+
+- Transfers
+
+---
+
+### Healthcare Platform
+
+Mobile healthcare platform including:
+
+- Doctors
+
+- Patients
+
+- Medical Records
+
+- Telemedicine
+
+---
+
+### B2B Commerce
+
+Business commerce application supporting:
+
+- Products
+
+- Orders
+
+- Pricing
+
+- Promotions
+
+---
+
+## 📫 Contact
+
+LinkedIn
+
+Email
+
+Portfolio
+
+---
+
+⭐ Always building scalable mobile solutions.
