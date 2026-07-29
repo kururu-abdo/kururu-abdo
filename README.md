@@ -1,3 +1,17 @@
+![Flutter](https://img.shields.io/badge/Flutter-Expert-blue)
+
+![Android](https://img.shields.io/badge/Android-Kotlin-green)
+
+![iOS](https://img.shields.io/badge/iOS-Swift-lightgrey)
+
+![Architecture](https://img.shields.io/badge/Clean%20Architecture-Yes-success)
+
+![CI/CD](https://img.shields.io/badge/CI/CD-GitHub%20Actions-orange)
+
+![Odoo](https://img.shields.io/badge/Odoo-ERP-purple)
+
+![Open to Work](https://img.shields.io/badge/Open%20to%20Work-Yes-brightgreen)
+
 # Hi, I'm Abdurrahim Hassan 👋
 
 Senior Mobile Software Engineer with 6+ years of experience building enterprise mobile applications using Flutter, Android, and iOS.
