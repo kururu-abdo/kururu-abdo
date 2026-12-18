@@ -32,7 +32,7 @@ Published, maintained apps on the App Store, with release cycles cut from days t
 ### Enterprise & warehouse systems
 Offline-first warehouse and ERP mobile apps used daily by 50+ warehouse staff — barcode scanning, picking, inventory, and transfers — backed by a 191-test suite.
 
-### Currently building
+### [secure-rag-knowledge-base](https://github.com/kururu-abdo/secure-rag-knowledge-base)
 A secure AI knowledge base: save links, notes, and PDFs, then ask questions grounded in your own sources — with per-user isolation, prompt-injection defenses, and cited answers.
 
 ## 🛠️ Core stack
