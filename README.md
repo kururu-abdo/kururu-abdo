@@ -1,135 +1,48 @@
+# Hi, I'm Abdalrahim Hassan 👋
+
+**Full-Stack & Mobile Engineer** building AI products, secure systems, and scalable backends — based in Saudi Arabia, shipping for Saudi and MENA markets.
+
+5+ years across Flutter, native Android/iOS, Next.js/TypeScript, and Python/FastAPI. I build complete products end to end: mobile app → API → database → AI feature → release.
+
 ![Flutter](https://img.shields.io/badge/Flutter-Expert-blue)
-
-![Android](https://img.shields.io/badge/Android-Kotlin-green)
-
-![iOS](https://img.shields.io/badge/iOS-Swift-lightgrey)
-
-![Architecture](https://img.shields.io/badge/Clean%20Architecture-Yes-success)
-
-![CI/CD](https://img.shields.io/badge/CI/CD-GitHub%20Actions-orange)
-
-![Odoo](https://img.shields.io/badge/Odoo-ERP-purple)
-
+![Next.js](https://img.shields.io/badge/Next.js-TypeScript-black)
+![FastAPI](https://img.shields.io/badge/FastAPI-Python-teal)
+![AI](https://img.shields.io/badge/AI-LLM%20%2F%20RAG-purple)
+![Security](https://img.shields.io/badge/Security-Auth%20%2F%20RBAC-red)
 ![Open to Work](https://img.shields.io/badge/Open%20to%20Work-Yes-brightgreen)
 
-# Hi, I'm Abdurrahim Hassan 👋
-
-Senior Mobile Software Engineer with 6+ years of experience building enterprise mobile applications using Flutter, Android, and iOS.
-
-I specialize in scalable mobile architecture, ERP integration, offline-first systems, and CI/CD automation.
-
 ---
 
-## 🚀 About Me
+## 🚀 What I build
 
-- 📱 Senior Flutter Engineer
-- 🤖 Android & iOS Developer
-- 🏢 Enterprise Mobile Applications
-- 🔄 CI/CD Automation
-- 🏗 Clean Architecture
-- 📦 Odoo ERP Integration
-- 🌍 Based in Saudi Arabia
-- 💼 Open to Senior Mobile opportunities
+- 🤖 **AI products** — LLM integration, RAG / semantic search, conversational AI, on-device ML (Gemini, OpenAI, Claude)
+- 🏗️ **System design** — clean architecture, offline-first sync, role-based access, realtime updates, CI/CD
+- 🔐 **Security** — authentication, authorization, audit trails, safe handling of untrusted content in AI pipelines
+- 📱 **Mobile** — Flutter/Dart, Kotlin/Jetpack Compose, Swift/SwiftUI, Arabic/RTL-first experiences
+- 🌐 **Web & backend** — React, Next.js, TypeScript, Python/FastAPI, Supabase/Postgres, Firebase, REST APIs, Odoo ERP integration
 
----
+## 💼 Selected work
 
-## 💼 Core Expertise
+### NOQTA — parcel pickup-point platform
+Arabic delivery platform connecting senders, pickup points, and couriers: role-based access, shipment engine, realtime tracking, and push notifications.
 
-- Flutter
-- Dart
-- Android
-- Kotlin
-- Java
-- iOS
-- Swift
-- Clean Architecture
-- MVVM
-- REST APIs
-- Firebase
-- Supabase
-- Odoo ERP
-- SQLite
-- GitHub Actions
-- Fastlane
+### ORISA & صدى الإعمار التجارية
+Published, maintained apps on the App Store, with release cycles cut from days to under 30 minutes.
 
----
+### Enterprise & warehouse systems
+Offline-first warehouse and ERP mobile apps used daily by 50+ warehouse staff — barcode scanning, picking, inventory, and transfers — backed by a 191-test suite.
 
-## 🏗 Featured Projects
+### Currently building
+A secure AI knowledge base: save links, notes, and PDFs, then ask questions grounded in your own sources — with per-user isolation, prompt-injection defenses, and cited answers.
 
-### Enterprise ERP Mobile
+## 🛠️ Core stack
 
-Enterprise ERP application supporting:
-
-- Sales
-- Warehouse
-- Inventory
-- HR
-- Accounting
-
-Tech Stack
-
-Flutter
-
-Provider
-
-Odoo
-
-SQLite
-
-REST API
-
----
-
-### Warehouse Management System
-
-Offline-first warehouse application supporting:
-
-- Barcode Scanner
-
-- Picking
-
-- Inventory
-
-- Transfers
-
----
-
-### Healthcare Platform
-
-Mobile healthcare platform including:
-
-- Doctors
-
-- Patients
-
-- Medical Records
-
-- Telemedicine
-
----
-
-### B2B Commerce
-
-Business commerce application supporting:
-
-- Products
-
-- Orders
-
-- Pricing
-
-- Promotions
-
----
+`Flutter` · `Dart` · `Kotlin` · `Swift` · `TypeScript` · `React` · `Next.js` · `Python` · `FastAPI` · `PostgreSQL` · `Supabase` · `Firebase` · `Docker` · `GitHub Actions`
 
 ## 📫 Contact
 
-LinkedIn: https://www.linkedin.com/in/abdalrahim-hassan/
+- LinkedIn: https://www.linkedin.com/in/abdalrahim-hassan/
+- Email: abdurrahim.kururu@gmail.com
+- Portfolio: https://kururu-abdo.github.io/my_portfolio/
 
-Email: abdurrahim.kururu@gmail.com
-
-Portfolio: https://kururu-abdo.github.io/my_portfolio/
-
----
-
-⭐ Always building scalable mobile solutions.
+⭐ Open to Full-Stack, Mobile, and AI Product Engineering roles in Saudi Arabia.
